@@ -9,10 +9,10 @@ Required Features: <br />
 [x]Each card should include some information about the event or resource<br />
 <br />
 Stretch Features:<br />
-[]Buttons or links to a related resources are on each card component<br />
+[x]Buttons or links to a related resources are on each card component<br />
 [x]All cards have buttons or links in addition to text<br />
 [x]The site is responsive for both desktop and mobile formats<br />
 [x]Web app is shown in a mobile format<br />
 <br />
 Loom Link:<br />
-https://www.loom.com/share/f5cdc6c9b4124f75bc11779ba69b9676?sid=17e4747e-5cdc-44d6-a567-1bf2ad5fc271
+https://www.loom.com/share/eb917ebca427437baa1bcb78cd5092d1?sid=977bdf18-8cbd-454f-8500-09e08a1476e9
