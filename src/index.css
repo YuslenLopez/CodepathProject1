@@ -14,12 +14,15 @@ th {
 
 td {
   padding: 5px;
+  border: solid 3px black;
 }
 
 .time {
   height: 40px;
 }
-
+.Calendar{
+  background-color: beige;
+}
 .Eventgreen{
   background-color: lightgreen;
 
@@ -39,4 +42,33 @@ td {
   background-color: yellow;
 
 
+}
+
+.Eventpurple{
+  background-color: purple;
+}
+.Eventgreen button{
+  color: white;
+  background-color: gray;
+  border-radius: 8px;
+}
+.Eventred button{
+  color: white;
+  background-color: gray;
+  border-radius: 8px;
+}
+.Eventblue button{
+  color: white;
+  background-color: gray;
+  border-radius: 8px;
+}
+.Eventyellow button{
+  color: white;
+  background-color: gray;
+  border-radius: 8px;
+}
+.Eventpurple button{
+  color: white;
+  background-color: gray;
+  border-radius: 8px;
 }

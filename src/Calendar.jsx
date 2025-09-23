@@ -20,11 +20,11 @@ const Calendar = ()=>{
                 <tbody>
                     <tr>
                         <td className="time">8am</td>
-                        <Event event='Fancy Dinner' color='green' />
                         <td></td>
                         <td></td>
                         <td></td>
-                        <Event event='Circus' color='red' />
+                        <td></td>
+                        <td></td>
                         <td></td>
                         <td></td>
                     </tr>
@@ -32,7 +32,7 @@ const Calendar = ()=>{
                         <td className="time">9am</td>
                         <td></td>
                         <td></td>
-                        <Event event='waterpark' color='blue' />
+                        <td></td>
                         <td></td>
                         <td></td>
                         <td></td>
@@ -40,80 +40,80 @@ const Calendar = ()=>{
                     </tr>
                      <tr>
                         <td className="time">10am</td>
+                        <Event event='Uno' color='red' location="My home"/>
                         <td></td>
-                        <Event event='sunny day' color='yellow' location="My House" />
                         <td></td>
-                        <td></td>
+                        <Event event='Waterfall Park' color='blue' location="Brians's House" />
                         <td></td>
                         <td></td>
                         <td></td>
                     </tr>
                      <tr>
                         <td className="time">11am</td>
+                        <Event event='Uno' color='red' location="My home"/>
                         <td></td>
                         <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event='Waterfall Park' color='blue' location="Brians's House" />
                         <td></td>
                         <td></td>
                         <td></td>
                     </tr>
                      <tr>
                         <td className="time">12pm</td>
+                        <Event event='Monoploy' color='green' location="My home"/>
                         <td></td>
                         <td></td>
+                        <Event event='Waterfall Park' color='blue' location="Brians's House" />
                         <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event="BOTC TB" color="red" location="Max's House"/>
                         <td></td>
                     </tr>
                      <tr>
                         <td className="time">1pm</td>
+                        <Event event='Monoploy' color='green' location="My home"/>
                         <td></td>
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event="BOTC TB" color="red" location="Max's House"/>
                         <td></td>
                     </tr>
                      <tr>
                         <td className="time">2pm</td>
+                        <Event event='Monoploy' color='green' location="My home"/>
                         <td></td>
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event="BOTC TB" color="red" location="Max's House"/>
+                        <Event event="BOTC S&V" color="purple" location="My House"/>
                     </tr>
                      <tr>
                         <td className="time">3pm</td>
                         <td></td>
                         <td></td>
                         <td></td>
+                        <Event event='Poker' color='green' location="TBT" />
                         <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event="BOTC TB" color="red" location="Max's House"/>
+                        <Event event="BOTC S&V" color="purple" location="My House"/>
                     </tr>
                      <tr>
                         <td className="time">4pm</td>
                         <td></td>
                         <td></td>
                         <td></td>
+                        <Event event='Poker' color='green' location="TBT" />
                         <td></td>
                         <td></td>
-                        <td></td>
-                        <td></td>
+                        <Event event="BOTC S&V" color="purple" location="My House"/>
                     </tr>
                      <tr>
                         <td className="time">5pm</td>
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td></td>
+                        <Event event='Poker' color='green' location="TBT" />
                         <td></td>
                         <td></td>
                         <td></td>
