@@ -1,6 +1,6 @@
 const Event = (props) => {
     return(
-        <td className={"Event"+props.color}><h5>{props.event}</h5><h6>{props.location}</h6><button>Join Event</button></td>
+        <td className={"Event"}><h5>{props.event}</h5><img src={props.imgsource}></img><h6>{"By "+props.creator}</h6><a href={props.buttonLink}><button>Purchase Game</button></a></td>
 
 
     )
